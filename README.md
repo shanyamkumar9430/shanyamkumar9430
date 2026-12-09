@@ -39,6 +39,8 @@ I'm a final-year CSE student building real Python and ML projects while preparin
 ## 📫 Connect with me
 
 - GitHub: [@shanyamkumar9430](https://github.com/shanyamkumar9430)
+- LinkedIn: https://www.linkedin.com/in/shanyam-kumar-b52959242
+- Email: ssatyamkumar957@gmail.com
 
 ---
 
