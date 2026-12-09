@@ -1,3 +1,5 @@
+![Shanyam Kumar — Python | AI/ML | GenAI](banner.png)
+
 # Hi, I'm Shanyam Kumar 👋
 
 **Final-Year B.Tech CSE Student | Python Developer | AI/ML Enthusiast**
