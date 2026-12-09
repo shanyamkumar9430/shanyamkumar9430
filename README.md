@@ -1,47 +1,71 @@
 # Hi, I'm Shanyam Kumar 👋
 
-**B.Tech CSE (Final Year) | Amity University Rajasthan**
-**Python Developer | Learning ML, AI & GenAI**
+**Final-Year B.Tech CSE Student | Python Developer | AI/ML Enthusiast**
 
-I'm a final-year CSE student building real Python and ML projects while preparing for interviews. I like turning an idea into working code — and then improving it line by line.
+Hey! I'm Shanyam, a Computer Science Engineering student at Amity University Rajasthan.
 
----
+I'm interested in Python, Artificial Intelligence and Machine Learning. I enjoy learning new things and applying what I learn by building small projects and solving real-world problems.
 
-## 🛠️ What I'm working with
+I'm still learning and improving my skills every day. My goal is to become a good software engineer and build useful applications.
 
-- **Language:** Python
-- **Web:** Flask, HTML
-- **ML / AI:** Machine Learning, NLP, Gemini AI
-- **Tools:** Git, GitHub, Jupyter Notebook
+## 👨‍💻 A Little About Me
 
----
+- 🎓 Pursuing B.Tech in Computer Science Engineering.
+- 🐍 Learning and working with Python.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💡 Exploring Generative AI and Agentic AI.
+- 📚 Practising Data Structures and Algorithms.
+- 🚀 Always ready to learn and try something new.
 
-## 🚀 Projects
+## 🛠️ Technologies & Tools
 
-| Project | What it does |
-|---|---|
-| [xiarch-agent](https://github.com/shanyamkumar9430/xiarch-agent) | Autonomous SOC Security Agent using Gemini AI |
-| [ai-resume-analyzer](https://github.com/shanyamkumar9430/ai-resume-analyzer) | AI-powered resume analyzer using Python, Flask and NLP |
-| [loan-approval-system](https://github.com/shanyamkumar9430/loan-approval-system) | Machine learning project that predicts loan approval using applicant data |
-| [customer-support-chatbot](https://github.com/shanyamkumar9430/customer-support-chatbot) | Customer support chatbot |
-| [vision-trace](https://github.com/shanyamkumar9430/vision-trace) | Computer vision project |
+- **Programming:** Python, SQL
+- **Libraries:** NumPy, Pandas, Scikit-learn
+- **AI/ML:** Machine Learning, NLP, Data Preprocessing
+- **Web:** Flask, HTML, CSS
+- **Tools:** Git, GitHub, VS Code
 
----
+## 📌 My Projects
 
-## 📌 Currently focused on
+### 1. AI Resume Analyzer
 
-- Python + DSA interview preparation
-- Building clean, well-documented ML projects
-- Learning GenAI by building, not just watching tutorials
+A Python-based project that analyzes resumes and helps identify relevant skills.
 
----
+[View Project](https://github.com/shanyamkumar9430/ai-resume-analyzer)
 
-## 📫 Connect with me
+### 2. Xiarch Agentic AI
+
+An AI-based security analysis project that uses Gemini and Python tools.
+
+[View Project](https://github.com/shanyamkumar9430/xiarch-agent)
+
+### 3. Churn Prediction Pipeline
+
+A machine learning project that predicts customer churn using classification algorithms.
+
+[View Project](https://github.com/shanyamkumar9430/churn-prediction-pipeline)
+
+### 4. Sentiment Analyzer
+
+A simple NLP project that identifies sentiment in text.
+
+[View Project](https://github.com/shanyamkumar9430/sentiment-analyzer)
+
+## 🌱 Currently Learning
+
+- Improving my Python programming skills.
+- Practising DSA and problem-solving.
+- Learning more about Machine Learning.
+- Exploring Generative AI and real-world AI applications.
+
+## 🤝 Let's Connect
 
 - GitHub: [@shanyamkumar9430](https://github.com/shanyamkumar9430)
-- LinkedIn: https://www.linkedin.com/in/shanyam-kumar-b52959242
+- LinkedIn: [Shanyam Kumar](https://www.linkedin.com/in/shanyam-kumar-b52959242)
 - Email: ssatyamkumar957@gmail.com
 
 ---
 
-*Open to internships and entry-level Python / ML roles.*
+Thanks for visiting my profile! 😊
+
+I'm always learning, building and improving. Feel free to explore my projects.
